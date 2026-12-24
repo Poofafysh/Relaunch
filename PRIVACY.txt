@@ -1,0 +1,48 @@
+Relaunch - privacy
+Last changed: 18 December 2026
+
+Relaunch has no account, no ads and no tracking. Two things use the internet.
+
+1. Looking for updates
+After opening and every 6 hours, Relaunch asks GitHub whether there is a newer
+version. GitHub sees your IP address, as any website does. Turn it off under
+Settings, "Check for updates". GitHub's privacy statement applies there:
+https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+
+2. Issue reports, only if you say yes
+Relaunch asks once whether it may send them. Until you choose "Send reports",
+nothing is sent. Changing your mind is as easy: Settings, "Send issue reports".
+
+What is in a report:
+- the error or crash, or what you wrote under "Report a problem";
+- the last 60 lines of Relaunch's log: what it did, with the names of programs;
+- the versions of Relaunch and Windows;
+- a random number made for this copy, to tell one PC with ten errors from ten
+  PCs with one.
+What is left out: your name and your PC's name as Windows knows them, the
+folders files are in, and window titles. What you write yourself is sent as you
+wrote it, apart from those. "Show file" under Settings shows the log.
+
+Why: to find and fix what goes wrong. The legal basis is your consent.
+Who gets it: the author of Relaunch, through Sentry (Functional Software, Inc.,
+United States), which stores the reports. Sentry sees your IP address when a
+report arrives; Relaunch's project is set not to keep it. Reports are never
+sold or used for anything else.
+How long: Sentry deletes them after 90 days at most.
+
+On your PC
+Your pins, settings and log stay in the "data" folder next to relaunch.exe, also
+after uninstalling, until you delete that folder.
+How a service was set up before you changed or deleted it is kept in the registry,
+under HKEY_LOCAL_MACHINE\SOFTWARE\Relaunch, also after uninstalling, so that it can
+be put back. No passwords are in it, and none of it is sent.
+
+Your rights
+Depending on where you live you can ask to see, correct or delete what was sent,
+and complain to your data protection authority. A report doesn't say who you
+are, so add the text of "copy" in reports.json (in the folder above): it finds
+the reports from your PC.
+
+Contact
+Poof, at https://github.com/Poofafysh/Relaunch/issues
+What you write there is public: leave personal details out.
