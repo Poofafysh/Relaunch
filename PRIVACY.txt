@@ -1,12 +1,15 @@
 Relaunch - privacy
-Last changed: 18 December 2026
+Last changed: 23 December 2026
 
 Relaunch has no account, no ads and no tracking. Two things use the internet.
+"Search online" in a menu is not one of them: it opens a Google search for that
+name in your browser, only when you click it.
 
 1. Looking for updates
-After opening and every 6 hours, Relaunch asks GitHub whether there is a newer
-version. GitHub sees your IP address, as any website does. Turn it off under
-Settings, "Check for updates". GitHub's privacy statement applies there:
+After opening and every 6 hours (every 15 minutes while that fails), Relaunch asks
+GitHub whether there is a newer version. GitHub sees your IP address, as any website
+does. Turn it off under Settings, "Check for updates". GitHub's privacy statement
+applies there:
 https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
 
 2. Issue reports, only if you say yes
@@ -32,10 +35,13 @@ How long: Sentry deletes them after 90 days at most.
 
 On your PC
 Your pins, settings and log stay in the "data" folder next to relaunch.exe, also
-after uninstalling, until you delete that folder.
-How a service was set up before you changed or deleted it is kept in the registry,
-under HKEY_LOCAL_MACHINE\SOFTWARE\Relaunch, also after uninstalling, so that it can
-be put back. No passwords are in it, and none of it is sent.
+after uninstalling, until you delete that folder. If you had version 0.5.1 or older,
+its list is also still in %APPDATA%\Relaunch.
+How a service or driver was set up before you changed it, and everything Windows
+keeps on a service you deleted, stays in the registry under
+HKEY_LOCAL_MACHINE\SOFTWARE\Relaunch, also after uninstalling, so that it can be put
+back. The password of its account is never in it. A deleted service's own settings can
+hold secrets, so only administrators can read that copy. None of it is sent.
 
 Your rights
 Depending on where you live you can ask to see, correct or delete what was sent,
