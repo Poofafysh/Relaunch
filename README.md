@@ -26,6 +26,7 @@ Relaunch shows which programs are running, how much CPU, GPU and memory they use
 - **Keep alive:** Reopens selected programs automatically if they crash.
 - **Services:** Starts, stops, restarts and edits Windows services, and can restore their original settings.
 - **Startup programs:** Lists everything that starts with Windows and turns entries on or off.
+- **Drivers:** Lists installed drivers with their details, devices and startup type.
 - **Mini window:** Fits the essentials into a corner of your screen.
 
 ## Installation
@@ -33,7 +34,7 @@ Relaunch shows which programs are running, how much CPU, GPU and memory they use
 1. Download and run [Relaunch-Setup.exe](https://github.com/Poofafysh/Relaunch/releases/latest/download/Relaunch-Setup.exe).
 2. If Windows warns about an unknown publisher, select **More info**, then **Run anyway**. The warning appears because the installer is not code-signed. Only continue if you downloaded it from this page.
 
-**Requirements:** 64-bit Windows 10 or 11 (currently tested on Windows 10) and administrator rights, which Relaunch needs to manage services and elevated programs.
+**Requirements:** 64-bit Windows 10 or 11 and administrator rights, which Relaunch needs to manage services and elevated programs.
 
 **Updates:** Relaunch notifies you when a new version is available, and you choose when to install it. Each update's digital signature is verified before installation.
 
