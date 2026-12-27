@@ -1,10 +1,10 @@
-﻿Relaunch contains or is built with the software and fonts below, each under its own licence.
-Where a package offers a choice of licences with Apache-2.0 in it, Apache-2.0 is the one used.
+﻿Relaunch includes, or is built with, the following software and fonts. Each component is subject to its own license.
+If a component is available under a choice of licenses that includes Apache-2.0, Relaunch uses it under Apache-2.0.
 
-accesskit 0.25.2: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-accesskit_consumer 0.39.2: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-accesskit_windows 0.35.2: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-accesskit_winit 0.34.2: Apache-2.0 (no licence file of its own; the standard text applies)
+accesskit 0.25.2: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+accesskit_consumer 0.39.2: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+accesskit_windows 0.35.2: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+accesskit_winit 0.34.2: Apache-2.0 (no separate license file; the standard license text applies)
 adler2 2.0.1: 0BSD OR MIT OR Apache-2.0
 ahash 0.8.12: MIT OR Apache-2.0
 allocator-api2 0.2.22: MIT OR Apache-2.0
@@ -17,7 +17,7 @@ block-buffer 0.10.4: MIT OR Apache-2.0
 bytemuck 1.25.2: Zlib OR Apache-2.0 OR MIT
 byteorder-lite 0.1.0: Unlicense OR MIT
 cfg-if 1.0.5: MIT OR Apache-2.0
-clipboard-win 5.5.0: BSL-1.0 (no licence file of its own; the standard text applies)
+clipboard-win 5.5.0: BSL-1.0 (no separate license file; the standard license text applies)
 codespan-reporting 0.13.1: Apache-2.0
 color 0.3.3: Apache-2.0 OR MIT
 cpufeatures 0.2.17: MIT OR Apache-2.0
@@ -27,19 +27,19 @@ cursor-icon 1.2.0: MIT OR Apache-2.0 OR Zlib
 curve25519-dalek 4.1.3: BSD-3-Clause
 digest 0.10.7: MIT OR Apache-2.0
 dpi 0.1.2: Apache-2.0 AND MIT
-ecolor 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
+ecolor 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
 ed25519 2.2.3: Apache-2.0 OR MIT
 ed25519-dalek 2.2.0: BSD-3-Clause
-eframe 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-egui 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-egui-wgpu 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-egui-winit 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-egui_glow 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-egui_system_font_provider 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
+eframe 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+egui 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+egui-wgpu 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+egui-winit 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+egui_glow 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+egui_system_font_provider 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
 either 1.19.0: MIT OR Apache-2.0
-emath 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-epaint 0.37.0: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
-epaint_default_fonts 0.37.0: (MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0 (no licence file of its own; the standard text applies)
+emath 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+epaint 0.37.0: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
+epaint_default_fonts 0.37.0: (MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0 (no separate license file; the standard license text applies)
 equivalent 1.0.3: Apache-2.0 OR MIT
 error-code 3.4.0: BSL-1.0
 euclid 0.22.14: MIT OR Apache-2.0
@@ -95,7 +95,7 @@ poll-promise 0.3.0: MIT OR Apache-2.0
 pollster 1.0.3: MIT OR Apache-2.0
 polycool 0.4.0: MIT OR Apache-2.0
 presser 0.3.1: MIT OR Apache-2.0
-profiling 1.0.18: MIT OR Apache-2.0 (no licence file of its own; the standard text applies)
+profiling 1.0.18: MIT OR Apache-2.0 (no separate license file; the standard license text applies)
 pxfm 0.1.30: BSD-3-Clause OR Apache-2.0
 range-alloc 0.1.5: MIT OR Apache-2.0
 raw-window-handle 0.6.2: MIT OR Apache-2.0 OR Zlib
@@ -6745,7 +6745,7 @@ authorization of the copyright holder.
 For the setup program
 ==============================================================================
 
-The setup is made with NSIS. Its source code: https://nsis.sourceforge.io
+The installer is created with NSIS. Source code: https://nsis.sourceforge.io
 
 COPYRIGHT
 ---------
