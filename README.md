@@ -2,69 +2,67 @@
 
 <h1 align="center">Relaunch</h1>
 
-<p align="center">A lightweight process manager for Windows 10 and 11.</p>
+<p align="center">Restart any Windows program in one click.</p>
 
 <p align="center">
-<a href="https://github.com/Poofafysh/Relaunch/releases/latest/download/Relaunch-Setup.exe"><b>Download</b></a>
+<a href="https://github.com/Poofafysh/Relaunch/releases/latest/download/Relaunch-Setup.exe"><b>Download for Windows</b></a>
 &nbsp;·&nbsp;
 <a href="https://github.com/Poofafysh/Relaunch/releases">Release notes</a>
 &nbsp;·&nbsp;
 <a href="https://github.com/Poofafysh/Relaunch/issues">Report an issue</a>
 </p>
 
-Relaunch shows which programs are running, which resources they use, and what started them. You can close or restart any program with one click.
+Relaunch is a free process manager for Windows 10 and 11. See what's running, find out what's slowing down your PC, and restart or end programs that stop responding.
 
 ## Features
 
-### Programs
+### Manage programs
 
-- **Restart:** Close a program and reopen it with the same command-line options.
-- **Grouped list:** View one entry per program instead of a separate entry for every process.
-- **Resource usage:** Sort programs by CPU, GPU, or memory usage.
-- **Program details:** See what started a program, whether it runs as administrator, and whether it crashed recently.
-- **Window picker:** Drag the crosshair onto a window to find, close, or restart the program that owns it.
-- **Pinned programs:** Keep frequently used programs on the first tab.
-- **Program options:** Keep a program's windows on top, change its priority, or always run it as administrator.
-- **Keep alive:** Restart selected programs automatically if they crash.
+- **Restart:** Close a program and reopen it with the same launch options.
+- **End:** Stop a program that no longer responds.
+- **Window picker:** Drag the crosshair onto a window to find, restart, or end its program.
+- **Keep alive:** Restart a program automatically when it crashes.
+- **Pins:** Keep the programs you use most on the first tab.
+- **Program options:** Keep a program on top, change its priority, or always run it as administrator.
 
-### Windows
+### Monitor your PC
 
-- **Services:** Start, stop, restart, and edit Windows services, and restore their original settings.
-- **Startup programs:** View the programs that start with Windows, and turn them on or off.
-- **Drivers:** View loaded drivers, their devices, and their startup types.
+- **Grouped list:** See one entry per program, not one per process.
+- **Resource usage:** Sort by CPU, GPU, or memory to find what's slowing down your PC.
+- **Program details:** Find out what started a program and why it crashed.
+- **Mini window:** Keep the essentials in a corner of your screen.
 
-### Interface
+### Control Windows
 
-- **Mini window:** Use a compact view that fits in a corner of the screen.
+- **Services:** Start, stop, and edit Windows services, and restore their original settings.
+- **Startup programs:** Choose which programs start with Windows.
+- **Drivers:** See which drivers are loaded and which devices use them.
 
-## Requirements
+## Install Relaunch
 
-- 64-bit Windows 10 or Windows 11
-- Administrator rights, which Relaunch needs to manage services and programs that run as administrator
-
-## Installation
+You need a 64-bit version of Windows 10 or 11 and an administrator account.
 
 1. Download [Relaunch-Setup.exe](https://github.com/Poofafysh/Relaunch/releases/latest/download/Relaunch-Setup.exe).
-2. Run the file and follow the instructions.
+2. Open the file. If Windows shows a warning, select **More info** > **Run anyway**.
+3. Follow the steps in the installer.
 
-> [!NOTE]
-> The installer is not code-signed, so Windows might display a warning about an unknown publisher. If you downloaded the installer from this page, select **More info**, and then select **Run anyway**.
+Windows shows the warning because the installer isn't code-signed. To stay safe, download Relaunch only from this page.
 
-## Updates
+## Update Relaunch
 
-Relaunch notifies you when a new version is available. You choose when to install it. Before installation, Relaunch verifies the digital signature of the update.
+Relaunch tells you when a new version is available. Select **Update** to install it. Relaunch checks the update's digital signature first.
 
-## Safety
+## Before you end a program
 
-> [!WARNING]
-> Closing a program can discard unsaved work. Stopping or changing a service that Windows requires can make your PC unstable until you restart it.
+- **Save your work.** When you end a program, you lose any unsaved changes.
+- **Be careful with services.** If you stop a service that Windows needs, your PC might become unstable until you restart it.
 
-Relaunch lists the core processes of Windows but does not close them.
+Relaunch never ends the processes that Windows can't run without.
 
 ## Privacy
 
-Relaunch has no accounts, advertisements, or tracking. It sends issue reports only with your consent, and you can turn off update checks. For details, see [PRIVACY.txt](PRIVACY.txt).
+Relaunch has no accounts, ads, or tracking. It sends issue reports only if you agree. To learn more, see the [privacy statement](PRIVACY.txt).
 
 ## License
 
-Relaunch is free for personal and commercial use. You may share the unmodified installer free of charge. Relaunch is not open source, and this repository contains only the downloads and documentation. For details, see [LICENSE.txt](LICENSE.txt) and [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+Relaunch is free for personal and commercial use, but it isn't open source. This repository contains only the installer and its documentation. To learn more, see the [license](LICENSE.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt).
