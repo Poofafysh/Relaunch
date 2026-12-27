@@ -33,9 +33,9 @@ Each report includes:
 - A random number for your copy of Relaunch, which shows whether ten errors come
   from one PC or from ten
 
-Reports never include window titles. Relaunch also removes your name, your PC's
-name, and the folders that files are in, even from messages you write. It sends
-the rest of your message as you wrote it.
+Reports don't include window titles. Relaunch also removes your name and your
+PC's name, as Windows knows them, and the folders that files are in. It does this
+even in messages you write, and sends the rest as you wrote it.
 
 To see the log, open Settings and select "Show file".
 
