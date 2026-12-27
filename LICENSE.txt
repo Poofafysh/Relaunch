@@ -1,35 +1,53 @@
-Relaunch - licence
+Relaunch License Agreement
 Copyright (c) 2026 Poof. All rights reserved.
 
-1. What you may do
-You may install and use Relaunch for free, at home and at work, on as many PCs
-as you like, and pass on the unchanged setup for free. You may not sell it,
-change it or pass on a changed copy, except where the law or the licence of a
-part of it (see THIRD-PARTY-NOTICES.txt) allows that.
 
-2. What to be careful with
-Relaunch runs as administrator and can end programs, services and drivers.
-WORK THAT ISN'T SAVED IN A PROGRAM IS LOST WHEN THAT PROGRAM IS ENDED. Ending
-something Windows or another program needs can make the PC unstable until it is
-restarted. Save your work first, and only end what you know.
+1. PERMITTED USE
 
-3. No warranty
+You may install and use Relaunch free of charge, for personal and commercial
+purposes, on any number of PCs. You may share the unmodified installer free of
+charge.
+
+You may not sell Relaunch, modify it, or distribute a modified copy, except where
+the law or the license of a third-party component permits it. The third-party
+components and their licenses are listed in THIRD-PARTY-NOTICES.txt.
+
+
+2. RISKS
+
+Relaunch runs as administrator and can stop programs, services, and drivers.
+STOPPING A PROGRAM DISCARDS ANY UNSAVED WORK IN THAT PROGRAM. Stopping an item
+that Windows or another program requires can make your PC unstable until you
+restart it. Save your work first, and stop only items that you recognize.
+
+
+3. NO WARRANTY
+
 RELAUNCH IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND,
 EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
 
-4. Liability
-TO THE EXTENT THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY DAMAGE THAT COMES
-FROM USING RELAUNCH OR NOT BEING ABLE TO USE IT, INCLUDING LOST DATA, LOST WORK
-AND LOST PROFIT.
 
-5. Your rights stay
-Nothing here limits rights or liability that the law where you live doesn't let
-a licence limit, such as your rights as a consumer.
+4. LIMITATION OF LIABILITY
 
-6. Other names
-Relaunch isn't made, endorsed or sponsored by Microsoft, Valve, Discord or any
-other company whose programs it shows. Their names belong to them.
+TO THE EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY DAMAGE THAT
+RESULTS FROM THE USE OF RELAUNCH OR THE INABILITY TO USE IT, INCLUDING LOST DATA,
+LOST WORK, AND LOST PROFITS.
 
-7. Privacy
-PRIVACY.txt says what leaves your PC.
+
+5. STATUTORY RIGHTS
+
+This agreement does not limit any right or liability that cannot be limited under
+the law that applies to you, including your rights as a consumer.
+
+
+6. TRADEMARKS
+
+Relaunch is not created, endorsed, or sponsored by Microsoft, Valve, Discord, or
+any other company whose programs it displays. All names and trademarks belong to
+their respective owners.
+
+
+7. PRIVACY
+
+For information about the data that Relaunch sends and stores, see PRIVACY.txt.
