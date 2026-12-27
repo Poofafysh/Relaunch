@@ -1,54 +1,90 @@
-Relaunch - privacy
-Last changed: 23 December 2026
+Relaunch Privacy Statement
+Last updated: December 27, 2026
 
-Relaunch has no account, no ads and no tracking. Two things use the internet.
-"Search online" in a menu is not one of them: it opens a Google search for that
-name in your browser, only when you click it.
+Relaunch has no accounts, advertisements, or tracking. It connects to the
+internet for two purposes only: to check for and download updates and, with your
+consent, to send issue reports.
 
-1. Looking for updates
-After opening and every 6 hours (every 15 minutes while that fails), Relaunch asks
-GitHub whether there is a newer version. GitHub sees your IP address, as any website
-does. Turn it off under Settings, "Check for updates". GitHub's privacy statement
-applies there:
+If you select "Search online" in a menu, Relaunch opens a Google search for the
+selected name in your browser. Relaunch itself sends nothing.
+
+
+1. UPDATE CHECKS
+
+Relaunch contacts GitHub to check for a new version when it opens and every
+6 hours after that. If a check fails, Relaunch tries again every 15 minutes.
+
+GitHub receives your IP address, as does any website that you visit. The GitHub
+privacy statement applies:
 https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
 
-2. Issue reports, only if you say yes
-Relaunch asks once whether it may send them. Until you choose "Send reports",
-nothing is sent. Changing your mind is as easy: Settings, "Send issue reports".
+To turn off update checks, open Settings and turn off "Check for updates".
 
-What is in a report:
-- the error or crash, or what you wrote under "Report a problem";
-- the last 60 lines of Relaunch's log: what it did, with the names of programs;
-- the versions of Relaunch and Windows;
-- a random number made for this copy, to tell one PC with ten errors from ten
-  PCs with one.
-What is left out: your name and your PC's name as Windows knows them, the
-folders files are in, and window titles. What you write yourself is sent as you
-wrote it, apart from those. "Show file" under Settings shows the log.
 
-Why: to find and fix what goes wrong. The legal basis is your consent.
-Who gets it: the author of Relaunch, through Sentry (Functional Software, Inc.,
-United States), which stores the reports. Sentry sees your IP address when a
-report arrives; Relaunch's project is set not to keep it. Reports are never
-sold or used for anything else.
-How long: Sentry deletes them after 90 days at most.
+2. ISSUE REPORTS
 
-On your PC
-Your pins, settings and log stay in the "data" folder next to relaunch.exe, also
-after uninstalling, until you delete that folder. If you had version 0.5.1 or older,
-its list is also still in %APPDATA%\Relaunch.
-How a service or driver was set up before you changed it, and everything Windows
-keeps on a service you deleted, stays in the registry under
-HKEY_LOCAL_MACHINE\SOFTWARE\Relaunch, also after uninstalling, so that it can be put
-back. The password of its account is never in it. A deleted service's own settings can
-hold secrets, so only administrators can read that copy. None of it is sent.
+Relaunch asks for your permission once. It sends no reports unless you select
+"Send reports". To change your choice, open Settings and turn "Send issue
+reports" on or off.
 
-Your rights
-Depending on where you live you can ask to see, correct or delete what was sent,
-and complain to your data protection authority. A report doesn't say who you
-are, so add the text of "copy" in reports.json (in the folder above): it finds
-the reports from your PC.
+A report contains:
+- The error or crash, or the message that you wrote under "Report a problem"
+- The last 60 lines of the Relaunch log, which describe recent activity and
+  include program names
+- The versions of Relaunch and Windows
+- A random number that identifies this copy of Relaunch, so that repeated errors
+  on one PC can be distinguished from errors on several PCs
 
-Contact
-Poof, at https://github.com/Poofafysh/Relaunch/issues
-What you write there is public: leave personal details out.
+Reports do not include window titles. Relaunch also removes the following
+information from every report, including from messages that you write:
+- Your name and the name of your PC, as they are known to Windows
+- The folders that files are stored in
+
+The rest of your message is sent as you wrote it. To view the log, open Settings
+and select "Show file".
+
+Purpose and legal basis: Reports are used only to find and fix problems. The
+legal basis is your consent.
+
+Recipients: Reports go to the author of Relaunch through Sentry (Functional
+Software, Inc., United States), which stores them. Sentry receives your IP
+address when a report arrives, but the Relaunch project is configured not to
+store it. Reports are never sold or used for any other purpose.
+
+Retention: Sentry deletes reports after no more than 90 days.
+
+
+3. DATA STORED ON YOUR PC
+
+Relaunch does not send the following data, except for the part of the log that is
+included in issue reports.
+
+- Pinned programs, settings, and the log are stored in the "data" folder next to
+  relaunch.exe. If you used version 0.5.1 or earlier, the list from that version
+  is also stored in %APPDATA%\Relaunch.
+- The original settings of services and drivers that you changed, and a copy of
+  the settings of services that you deleted, are stored in the registry under
+  HKEY_LOCAL_MACHINE\SOFTWARE\Relaunch. Relaunch uses this data to restore them.
+  It never contains the password of a service account. The copy of a deleted
+  service can be read by the same accounts as the service itself.
+
+This data remains on your PC after you uninstall Relaunch. To remove it, delete
+the folders and the registry key. Relaunch can then no longer restore the original
+settings.
+
+
+4. YOUR RIGHTS
+
+Depending on where you live, you may have the right to access, correct, or delete
+the data that was sent, and to file a complaint with your data protection
+authority.
+
+Reports do not identify you. To help the author find the reports from your PC,
+include the value of "copy" from the file reports.json in the "data" folder.
+
+
+5. CONTACT
+
+Poof: https://github.com/Poofafysh/Relaunch/issues
+
+Issues on GitHub are public. Do not include personal information.
