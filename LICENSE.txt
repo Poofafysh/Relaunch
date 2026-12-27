@@ -4,21 +4,20 @@ Copyright (c) 2026 Poof. All rights reserved.
 
 1. PERMITTED USE
 
-You may install and use Relaunch free of charge, for personal and commercial
-purposes, on any number of PCs. You may share the unmodified installer free of
-charge.
+You may install and use Relaunch for free, for personal and commercial purposes,
+on as many PCs as you like. You may share the unmodified installer for free.
 
-You may not sell Relaunch, modify it, or distribute a modified copy, except where
-the law or the license of a third-party component permits it. The third-party
-components and their licenses are listed in THIRD-PARTY-NOTICES.txt.
+You may not sell Relaunch, change it, or share a changed copy, unless the law or
+the license of a third-party component allows it. THIRD-PARTY-NOTICES.txt lists
+these components and their licenses.
 
 
 2. RISKS
 
 Relaunch runs as administrator and can stop programs, services, and drivers.
-STOPPING A PROGRAM DISCARDS ANY UNSAVED WORK IN THAT PROGRAM. Stopping an item
-that Windows or another program requires can make your PC unstable until you
-restart it. Save your work first, and stop only items that you recognize.
+WHEN YOU END A PROGRAM, YOU LOSE ANY UNSAVED WORK IN IT. If you stop something
+that Windows or another program needs, your PC might become unstable until you
+restart it. Save your work first, and stop only what you recognize.
 
 
 3. NO WARRANTY
@@ -50,4 +49,4 @@ their respective owners.
 
 7. PRIVACY
 
-For information about the data that Relaunch sends and stores, see PRIVACY.txt.
+To learn what data Relaunch sends and stores, see PRIVACY.txt.
