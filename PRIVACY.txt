@@ -33,7 +33,7 @@ Each report includes:
 - A random number for your copy of Relaunch, which shows whether ten errors come
   from one PC or from ten
 
-Reports don't include window titles. Relaunch also removes your name and your
+Reports do not include window titles. Relaunch also removes your name and your
 PC's name, as Windows knows them, and the folders that files are in. It does this
 even in messages you write, and sends the rest as you wrote it.
 
@@ -44,7 +44,7 @@ basis is your consent.
 
 Who receives them: The author of Relaunch. Sentry (Functional Software, Inc.,
 United States) stores the reports. Sentry sees your IP address when a report
-arrives, but Relaunch has set it not to keep the address. We never sell reports.
+arrives, but is set not to store it. We never sell reports.
 
 How long we keep them: Up to 90 days. Sentry then deletes them.
 
@@ -63,7 +63,7 @@ leave it.
   itself.
 
 This data stays on your PC after you uninstall Relaunch. To remove it, delete the
-folders and the registry key. You can't restore the original settings after that.
+folders and the registry key. You cannot restore the original settings after that.
 
 
 4. YOUR RIGHTS
@@ -71,7 +71,7 @@ folders and the registry key. You can't restore the original settings after that
 Depending on where you live, you can ask to see, correct, or delete the data you
 sent. You can also complain to your data protection authority.
 
-Reports don't say who you are. To help us find yours, include the value of "copy"
+Reports do not say who you are. To help us find yours, include the value of "copy"
 from the file reports.json in the "data" folder.
 
 
