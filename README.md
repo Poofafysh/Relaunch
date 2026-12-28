@@ -12,7 +12,7 @@
 <a href="https://github.com/Poofafysh/Relaunch/issues">Report an issue</a>
 </p>
 
-Relaunch is a free process manager for Windows 10 and 11. See what's running, find out what's slowing down your PC, and restart or end programs that stop responding.
+Relaunch is a free process manager for Windows 10 and 11. It shows what is running and what is slowing down your PC. You can restart or end programs that stop responding.
 
 ## Features
 
@@ -28,8 +28,8 @@ Relaunch is a free process manager for Windows 10 and 11. See what's running, fi
 ### Monitor your PC
 
 - **Grouped list:** See one entry per program, not one per process.
-- **Resource usage:** Sort by CPU, GPU, or memory to find what's slowing down your PC.
-- **Program details:** Find out what started a program and why it crashed.
+- **Resource usage:** Sort by CPU, GPU, or memory to find the programs that use the most.
+- **Program details:** See what started a program and why it crashed.
 - **Mini window:** Keep the essentials in a corner of your screen.
 
 ### Control Windows
@@ -46,7 +46,7 @@ You need a 64-bit version of Windows 10 or 11 and an administrator account.
 2. Open the file. If Windows shows a warning, select **More info** > **Run anyway**.
 3. Follow the steps in the installer.
 
-Windows shows the warning because the installer isn't code-signed. To stay safe, download Relaunch only from this page.
+Windows shows the warning because the installer is not code-signed. To stay safe, download Relaunch only from this page.
 
 ## Update Relaunch
 
@@ -57,7 +57,7 @@ Relaunch tells you when a new version is available. Select **Update** to install
 - **Save your work.** When you end a program, you lose any unsaved changes.
 - **Be careful with services.** If you stop a service that Windows needs, your PC might become unstable until you restart it.
 
-Relaunch never ends the processes that Windows can't run without.
+Relaunch never ends the processes that Windows cannot run without.
 
 ## Privacy
 
@@ -65,4 +65,4 @@ Relaunch has no accounts, ads, or tracking. It sends issue reports only if you a
 
 ## License
 
-Relaunch is free for personal and commercial use, but it isn't open source. This repository contains only the installer and its documentation. To learn more, see the [license](LICENSE.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt).
+Relaunch is free for personal and commercial use, but it is not open source. This repository contains only the installer and its documentation. To learn more, see the [license](LICENSE.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt).
